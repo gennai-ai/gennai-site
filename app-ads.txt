@@ -162,3 +162,19 @@ bold-win.com, 1013, RESELLER, 71746737d0bab951
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
 triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+# Pangle (account ID from the Pangle dashboard; reseller lines from pangleglobal.com/integration/app-ads-txt, 2026-12-21)
+OWNERDOMAIN=gennai.ai
+pangleglobal.com, 5048826, DIRECT
+opera.com, pub13738037153024, RESELLER, 55a0c5fd61378de3
+taurusx.com, 80068, RESELLER
+inmobi.com, c4319f8d812c4c93af6af06d3a10bf33, RESELLER, 83e75a7ae333ca9d
+pubmatic.com, 168292, RESELLER, 5d62403b186f2ace
+pubmatic.com, 168303, RESELLER, 5d62403b186f2ace
+start.io, 158727715, RESELLER
+display.io, 236374, RESELLER
+bidmachine.io, 1561, RESELLER
+bidmachine.io, 1560, RESELLER
+bidmachine.io, 1539, RESELLER
+indexexchange.com, 216408, RESELLER, 50b1c356f2c5c8fc
+rubiconproject.com, 28925, RESELLER, 0bfd66d529a55807
+bidease.com, P29k1jy31F0H, RESELLER
